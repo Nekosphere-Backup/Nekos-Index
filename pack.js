@@ -18,9 +18,10 @@
         'display:inline-flex;align-items:center;justify-content:center;transition:all .18s;margin-left:4px}' +
         '.pack-btn:hover{border-color:var(--accent-secondary,#f472b6);color:var(--accent-secondary,#f472b6)}' +
         '.pack-btn.on{background:var(--accent-secondary,#f472b6);border-color:var(--accent-secondary,#f472b6);color:#fff}' +
-        '.pack-bar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:900;display:flex;' +
+        '.pack-bar{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:900;display:flex;' +
         'align-items:center;gap:12px;padding:10px 16px;border-radius:999px;background:var(--bg-card,#1f1f23);' +
         'border:1px solid var(--accent-secondary,#f472b6);box-shadow:0 8px 30px rgba(0,0,0,.5);font-size:.9rem;' +
+        'max-width:calc(100vw - 20px);white-space:nowrap;' +
         'transition:transform .3s cubic-bezier(.22,1.28,.36,1)}' +
         '.pack-bar.show{transform:translate(-50%,0)}' +
         '.pack-bar b{color:var(--accent-secondary,#f472b6)}' +
@@ -53,18 +54,21 @@
         '.pack-toast{position:fixed;top:16px;left:50%;transform:translate(-50%,-80px);z-index:960;' +
         'background:var(--bg-card,#1f1f23);border:1px solid var(--accent-secondary,#f472b6);border-radius:999px;' +
         'padding:9px 20px;font-size:.85rem;transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.4)}' +
-        '.pack-toast.show{transform:translate(-50%,0)}';
+        '.pack-toast.show{transform:translate(-50%,0)}' +
+        'body.pack-open footer{padding-bottom:96px}body.pack-open .back-to-top{bottom:96px}';
     document.head.appendChild(css);
 
     /* ---------- item pick buttons ---------- */
     function syncButtons() {
         document.querySelectorAll('.pack-btn').forEach(function (b) {
             var on = picks.some(function (p) { return p.url === b.dataset.url; });
+            var t = on ? '✓' : '+';
             b.classList.toggle('on', on);
-            b.textContent = on ? '✓' : '+';
+            if (b.textContent !== t) b.textContent = t;
             b.title = on ? 'Remove from pack' : 'Add to pack';
         });
         bar.classList.toggle('show', picks.length > 0);
+        document.body.classList.toggle('pack-open', picks.length > 0);
         bar.querySelector('b').textContent = picks.length;
     }
     function toggle(url, name) {
@@ -215,7 +219,12 @@
         addButtons();
         syncButtons();
         fromLink();
-        // Re-tag buttons when the favorites list re-renders
-        new MutationObserver(addButtons).observe(document.body, { childList: true, subtree: true });
+        // Re-tag buttons when the favorites list re-renders (scoped to the
+        // favorites container — observing all of body caused an infinite
+        // mutation loop and froze the page)
+        var favList = document.querySelector('.favorites-list');
+        if (favList) {
+            new MutationObserver(addButtons).observe(favList, { childList: true, subtree: true });
+        }
     });
 })();

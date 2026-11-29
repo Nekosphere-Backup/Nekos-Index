@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 
 <title>Neko's Index — open-source apps, privacy tools & more</title>
 <meta name="description" content="A hand-picked list of open-source apps and privacy tools that actually work. Search by name or tag, star the ones you like, and check the guides if you're not sure where to start.">
@@ -18,7 +18,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700&family=VT323&display=swap" rel="stylesheet">
 
 <style>
 html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#fff}h1,h2,h3,.category-header,.modal h2,.page-title{font-family:'Outfit','Inter',sans-serif}
@@ -42,7 +42,7 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
 
     body {
         margin: 0;
-        min-height: 100vh;
+        min-height: 100vh; min-height: 100dvh;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -176,22 +176,27 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
     }
 
     .main-nav {
-        margin-top: 28px;
+        margin-top: 34px;
         display: flex;
         justify-content: center;
-        gap: 10px;
+        gap: 12px;
+        row-gap: 12px;
         flex-wrap: wrap;
         width: 100%;
-        max-width: 100%;
+        max-width: 440px;
         animation: fadeIn 0.6s 0.25s both;
+    }
+
+    #action {
+        margin-top: 30px;
     }
 
     .main-nav a {
         color: var(--text-primary);
         background: var(--bg-secondary);
         border: 1px solid var(--border-color);
-        padding: 10px 18px;
-        border-radius: 10px;
+        padding: 11px 20px;
+        border-radius: 12px;
         white-space: nowrap;
         font-size: 14px;
         font-weight: 500;
@@ -283,19 +288,19 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
         <nav class="main-nav" data-autonav></nav>
         <noscript>
         <nav class="main-nav">
-            <a href="index.html">Home</a>
-            <a href="list.html">Index</a>
-            <a href="guides.html">Guides</a>
-            <a href="mylists.html">My Lists</a>
-            <a href="notes.html">Notes</a>
-            <a href="socials.html">Socials</a>
-            <a href="sitemap.html">Sitemap</a>
-            <a href="privacy-settings.html">Privacy Settings</a>
-            <a href="privacy.html">Privacy</a>
-            <a href="disclaimer.html">Disclaimer</a>
-            <a href="dmca.html">DMCA</a>
-            <a href="donations.html">Donate</a>
-            <a href="adult.html">18+</a>
+            <a href="index">Home</a>
+            <a href="list">Index</a>
+            <a href="guides">Guides</a>
+            <a href="mylists">My Lists</a>
+            <a href="notes">Notes</a>
+            <a href="socials">Socials</a>
+            <a href="sitemap">Sitemap</a>
+            <a href="privacy-settings">Privacy Settings</a>
+            <a href="privacy">Privacy</a>
+            <a href="disclaimer">Disclaimer</a>
+            <a href="dmca">DMCA</a>
+            <a href="donations">Donate</a>
+            <a href="adult">18+</a>
         </nav>
         </noscript>
         <div id="action"></div>
@@ -304,16 +309,16 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
 
 <footer>
     <div>
-        <a href="list.html">Main Site</a> |
+        <a href="list">Main Site</a> |
         <a href="https://n3k0s-index.netlify.app/">Netlify</a> |
         <a href="https://marshmeadow.netlify.app/">Dev</a> |
         <a href="https://github.com/Nekomo-App/Nekos-Index">GitHub Repo</a> |
-        <a href="disclaimer.html">Disclaimer</a> |
-        <a href="dmca.html">DMCA</a> |
-        <a href="privacy.html">Privacy</a> |
-        <a href="notes.html">Notes</a> |
-        <a href="socials.html">Socials</a> |
-        <a href="donations.html">Donate</a>
+        <a href="disclaimer">Disclaimer</a> |
+        <a href="dmca">DMCA</a> |
+        <a href="privacy">Privacy</a> |
+        <a href="notes">Notes</a> |
+        <a href="socials">Socials</a> |
+        <a href="donations">Donate</a>
     </div>
 
     <br>
@@ -322,13 +327,13 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
 
     Quick heads up: this is just an index of links to other people's apps and sites. Nothing is hosted here, and we're not responsible for what's on the other end of a link — that's on the site or app itself.<br><br>
 
-    You're responsible for making sure anything you use here is legal in your area. See the full <a href="disclaimer.html">Disclaimer</a> and <a href="dmca.html">DMCA</a> pages for the details.<br><br>
+    You're responsible for making sure anything you use here is legal in your area. See the full <a href="disclaimer">Disclaimer</a> and <a href="dmca">DMCA</a> pages for the details.<br><br>
 
     Copyright complaint? Contact the linked site directly — we can't remove content we don't host.
 </footer>
 
 <script>
-const TARGET = "list.html";
+const TARGET = "list";
 const KEY = "nekos_verified";
 
 const status = document.getElementById("status");
@@ -358,7 +363,7 @@ action.appendChild(btn);
 // Blur out and disable the list-page links on this gate.
 // Runs on DOMContentLoaded so links injected by site-nav.js are included.
 document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('a[href="list.html"]').forEach(link => {
+    document.querySelectorAll('a[href="list"]').forEach(link => {
         link.style.pointerEvents = "none";
         link.style.filter = "blur(1.5px) grayscale(100%)";
         link.style.opacity = "0.45";

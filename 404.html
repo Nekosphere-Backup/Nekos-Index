@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Page Not Found - Neko's Index</title>
-<meta property="og:url" content="https://nekomo-app.github.io/Nekos-Index/404.html">
+<meta property="og:url" content="https://nekomo-app.github.io/Nekos-Index/404">
 <meta property="og:image" content="https://nekomo-app.github.io/Nekos-Index/og-image.png">
-<link rel="canonical" href="https://nekomo-app.github.io/Nekos-Index/404.html">
+<link rel="canonical" href="https://nekomo-app.github.io/Nekos-Index/404">
 <meta name="theme-color" content="#ff5c7a">
 <style>
 html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#fff}h1,h2,h3,.category-header,.modal h2,.page-title{font-family:'Outfit','Inter',sans-serif}
@@ -20,7 +20,7 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        min-height: 100vh;
+        min-height: 100vh; min-height: 100dvh;
         text-align: center;
     }
     .container {
@@ -110,19 +110,19 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
 <nav class="main-nav" data-autonav></nav>
 <noscript>
 <nav class="main-nav">
-    <a href="index.html">Home</a>
-    <a href="list.html">Index</a>
-    <a href="guides.html">Guides</a>
-    <a href="mylists.html">My Lists</a>
-    <a href="notes.html">Notes</a>
-    <a href="socials.html">Socials</a>
-    <a href="sitemap.html">Sitemap</a>
-    <a href="privacy-settings.html">Privacy Settings</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="disclaimer.html">Disclaimer</a>
-    <a href="dmca.html">DMCA</a>
-    <a href="donations.html">Donate</a>
-    <a href="adult.html">18+</a>
+    <a href="index">Home</a>
+    <a href="list">Index</a>
+    <a href="guides">Guides</a>
+    <a href="mylists">My Lists</a>
+    <a href="notes">Notes</a>
+    <a href="socials">Socials</a>
+    <a href="sitemap">Sitemap</a>
+    <a href="privacy-settings">Privacy Settings</a>
+    <a href="privacy">Privacy</a>
+    <a href="disclaimer">Disclaimer</a>
+    <a href="dmca">DMCA</a>
+    <a href="donations">Donate</a>
+    <a href="adult">18+</a>
 </nav>
 </noscript>
     <h1>404</h1>
@@ -130,28 +130,28 @@ html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#ff
     <p>Sorry, the page you are looking for does not exist or may have moved.</p>
     <input type="text" id="search404" placeholder="Search the index..." style="padding: 12px 18px; border-radius: 8px; border: 1px solid #26141e; background: #150a10; color: #fff; width: 100%; max-width: 300px; margin-bottom: 15px; font-size: 14px;">
     <br>
-    <a href="list.html" id="goSearch">Search Index</a>
+    <a href="list" id="goSearch">Search Index</a>
     <script>
         document.getElementById('goSearch').addEventListener('click', function(e) {
             const q = document.getElementById('search404').value.trim();
             if (q) {
                 e.preventDefault();
-                window.location.href = 'list.html?q=' + encodeURIComponent(q);
+                window.location.href = 'list?q=' + encodeURIComponent(q);
             }
         });
         document.getElementById('search404').addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
                 const q = this.value.trim();
-                if (q) window.location.href = 'list.html?q=' + encodeURIComponent(q);
+                if (q) window.location.href = 'list?q=' + encodeURIComponent(q);
             }
         });
     </script>
-    <a href="list.html">Go to Neko's Index</a>
+    <a href="list">Go to Neko's Index</a>
 </div>
 
 <footer>
     &copy; 2026 Neko's Index.
-    <a href="index.html" style="background: none; color: #666; padding: 0;">Home</a>
+    <a href="index" style="background: none; color: #666; padding: 0;">Home</a>
 </footer>
 
 <script src="i18n.js" defer></script>

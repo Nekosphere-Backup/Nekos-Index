@@ -5,22 +5,22 @@
 // Labels are translated via i18n.js when available (include i18n.js before this script).
 (() => {
     const LINKS = [
-        ['index.html', 'Home', 'nav.home'],
-        ['list.html', 'Index', 'nav.index'],
-        ['guides.html', 'Guides', 'nav.guides'],
-        ['mylists.html', 'My Lists', 'nav.mylists'],
-        ['notes.html', 'Notes', 'nav.notes'],
-        ['socials.html', 'Socials', 'nav.socials'],
-        ['sitemap.html', 'Sitemap', 'nav.sitemap'],
-        ['privacy-settings.html', 'Privacy Settings', 'nav.privacySettings'],
-        ['privacy.html', 'Privacy', 'nav.privacy'],
-        ['disclaimer.html', 'Disclaimer', 'nav.disclaimer'],
-        ['dmca.html', 'DMCA', 'nav.dmca'],
-        ['donations.html', 'Donate', 'nav.donate'],
-        ['adult.html', '18+', 'nav.adult'],
+        ['index', 'Home', 'nav.home'],
+        ['list', 'Index', 'nav.index'],
+        ['guides', 'Guides', 'nav.guides'],
+        ['mylists', 'My Lists', 'nav.mylists'],
+        ['notes', 'Notes', 'nav.notes'],
+        ['socials', 'Socials', 'nav.socials'],
+        ['sitemap', 'Sitemap', 'nav.sitemap'],
+        ['privacy-settings', 'Privacy Settings', 'nav.privacySettings'],
+        ['privacy', 'Privacy', 'nav.privacy'],
+        ['disclaimer', 'Disclaimer', 'nav.disclaimer'],
+        ['dmca', 'DMCA', 'nav.dmca'],
+        ['donations', 'Donate', 'nav.donate'],
+        ['adult', '18+', 'nav.adult'],
     ];
 
-    const current = location.pathname.split('/').pop() || 'index.html';
+    const current = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '');
 
     function label(fallback, key) {
         return (window.NekoI18n ? window.NekoI18n.t(key) : fallback);

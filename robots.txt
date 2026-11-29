@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /adult.html
+Disallow: /adult
 
 Sitemap: https://nekomo-app.github.io/Nekos-Index/sitemap.xml
