@@ -92,6 +92,14 @@ Neko's Index does not host any files or content. All links point to third-party 
 - Inter font from Google Fonts
 - No backend, no tracking cookies
 
+## 📣 Developers: Bring Your Project Back
+
+Have an app or project that's gone quiet — something you'd like to **revive, maintain, or keep developing**? We'd love to hear about it. Nekomo is open to collaborating with developers on bringing useful, loved projects back — whether that's co-maintaining, continuing development, or giving abandoned work a new home in the ecosystem.
+
+👉 Reach out through the contact links on the [bio site](https://marshmeadow.netlify.app) — **Telegram and Discord are the preferred methods of contact**, or join the [Nekomo Telegram](https://t.me/nekomoapp) / [Discord](https://discord.com/invite/E4Ezmgg7Ka) directly.
+
+---
+
 ## Disclaimer
 
 This site is an informational index only. We do not host, distribute, or control any of the linked content. We do not endorse piracy, copyright infringement, or misuse of any listed tool. Users are responsible for ensuring their use of any linked service complies with the laws in their jurisdiction.
