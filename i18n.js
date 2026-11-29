@@ -507,8 +507,8 @@
             }
             #nekoLangSwitcher select.neko-lang-floating:hover {
                 transform: translateY(-1px);
-                border-color: #3b82f6;
-                box-shadow: 0 6px 18px rgba(59, 130, 246, 0.3);
+                border-color: #ff5c7a;
+                box-shadow: 0 6px 18px rgba(255, 92, 122, 0.3);
             }
         `;
         document.head.appendChild(style);

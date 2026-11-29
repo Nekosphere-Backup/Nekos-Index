@@ -8,34 +8,35 @@
     <meta property="og:title" content="Neko's Index">
     <meta property="og:description" content="Open-source apps and privacy tools, hand-picked and organized so you can actually find what you need.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://neko-s-index.github.io/Nekos-Index/list.html">
-    <meta property="og:image" content="https://neko-s-index.github.io/Nekos-Index/og-image.png">
-    <link rel="canonical" href="https://neko-s-index.github.io/Nekos-Index/list.html">
+    <meta property="og:url" content="https://nekomo-app.github.io/Nekos-Index/list.html">
+    <meta property="og:image" content="https://nekomo-app.github.io/Nekos-Index/og-image.png">
+    <link rel="canonical" href="https://nekomo-app.github.io/Nekos-Index/list.html">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://neko-s-index.github.io/Nekos-Index/og-image.png">
-    <meta name="theme-color" content="#3b82f6">
+    <meta name="twitter:image" content="https://nekomo-app.github.io/Nekos-Index/og-image.png">
+    <meta name="theme-color" content="#ff5c7a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
     <style>
+html{scroll-behavior:smooth}::selection{background:rgba(255,92,122,.4);color:#fff}h1,h2,h3,.category-header,.modal h2,.page-title{font-family:'Outfit','Inter',sans-serif}
         * {
             box-sizing: border-box;
         }
 
         :root {
-            --bg-primary: #0a0a0b;
-            --bg-secondary: #141416;
-            --bg-tertiary: #1c1c1f;
-            --bg-card: #1f1f23;
-            --bg-card-hover: #27272b;
-            --text-primary: #ffffff;
-            --text-secondary: #a1a1aa;
-            --text-muted: #71717a;
-            --accent-primary: #3b82f6;
-            --accent-secondary: #f472b6;
-            --accent-gradient: linear-gradient(115deg, #3b82f6 0%, #f472b6 100%);
-            --border-color: #27272a;
+            --bg-primary: #0c0508;
+            --bg-secondary: #150a10;
+            --bg-tertiary: #1b0f15;
+            --bg-card: #1f1017;
+            --bg-card-hover: #26141e;
+            --text-primary: #f7ecf0;
+            --text-secondary: #b9929f;
+            --text-muted: #8a6a75;
+            --accent-primary: #ff5c7a;
+            --accent-secondary: #e5395f;
+            --accent-gradient: linear-gradient(115deg, #ff5c7a 0%, #e5395f 100%);
+            --border-color: rgba(255,92,122,0.16);
             --success: #22c55e;
             --warning: #f59e0b;
             --danger: #ef4444;
@@ -51,8 +52,8 @@
         }
 
         .ip-warning {
-            background: linear-gradient(90deg, #1e1b4b 0%, #312e81 100%);
-            color: #e0e7ff;
+            background: linear-gradient(90deg, #2d0a1e 0%, #4a1030 100%);
+            color: #f7ecf0;
             text-align: center;
             padding: 12px 20px;
             font-size: 13px;
@@ -66,7 +67,7 @@
 
         .ip-reveal-btn {
             background: rgba(255, 255, 255, 0.1);
-            color: #e0e7ff;
+            color: #f7ecf0;
             border: 1px solid rgba(255, 255, 255, 0.25);
             border-radius: 8px;
             padding: 2px 10px;
@@ -272,7 +273,7 @@
             background: var(--bg-card-hover);
             border-color: var(--accent-primary);
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+            box-shadow: 0 4px 12px rgba(255, 92, 122, 0.15);
         }
 
         body.layout-grid .category-content ul {
@@ -589,7 +590,7 @@
 
         .other-indexes-gate button:enabled:hover {
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 4px 12px rgba(255, 92, 122, 0.35);
         }
 
         .dmca {
@@ -736,7 +737,7 @@
 
         .disclaimer-button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+            box-shadow: 0 4px 15px rgba(255, 92, 122, 0.4);
         }
 
         .disclaimer-button:active {
@@ -774,7 +775,7 @@
         .search-input:focus {
             outline: none;
             border-color: var(--accent-primary);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+            box-shadow: 0 0 0 3px rgba(255, 92, 122, 0.1);
         }
 
         .search-input::placeholder {
@@ -837,7 +838,7 @@
             border-color: transparent;
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 6px 18px rgba(255, 92, 122, 0.3);
         }
 
         /* Back to Top Button */
@@ -860,7 +861,7 @@
             visibility: hidden;
             transition: all 0.3s ease;
             z-index: 1000;
-            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+            box-shadow: 0 4px 15px rgba(255, 92, 122, 0.4);
         }
 
         .back-to-top.show {
@@ -870,7 +871,7 @@
 
         .back-to-top:hover {
             transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+            box-shadow: 0 6px 20px rgba(255, 92, 122, 0.5);
         }
 
         /* Scroll Progress Bar */
@@ -907,7 +908,7 @@
             color: #fff;
             border-color: transparent;
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 8px 25px rgba(255, 92, 122, 0.35);
         }
 
         .theme-icon {
@@ -937,7 +938,7 @@
             color: #fff;
             border-color: transparent;
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 8px 25px rgba(255, 92, 122, 0.35);
         }
 
         /* Menu Hub: consolidates Theme, Guide, Settings, and Language into one button */
@@ -967,7 +968,7 @@
             color: #fff;
             border-color: transparent;
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 8px 25px rgba(255, 92, 122, 0.35);
         }
 
         .menu-hub-panel {
@@ -1128,7 +1129,7 @@
             border-color: transparent;
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 6px 20px rgba(255, 92, 122, 0.35);
         }
 
         /* Random App */
@@ -1151,14 +1152,14 @@
             border-color: transparent;
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 6px 18px rgba(255, 92, 122, 0.3);
         }
 
         li.app-highlight {
-            background: rgba(59, 130, 246, 0.22) !important;
-            border: 1px solid rgba(59, 130, 246, 0.6) !important;
+            background: rgba(255, 92, 122, 0.22) !important;
+            border: 1px solid rgba(255, 92, 122, 0.6) !important;
             border-radius: 12px;
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2), 0 4px 14px rgba(59, 130, 246, 0.15) !important;
+            box-shadow: 0 0 0 2px rgba(255, 92, 122, 0.2), 0 4px 14px rgba(255, 92, 122, 0.15) !important;
             transition: all 0.3s ease;
         }
 
@@ -1347,7 +1348,7 @@
             border-color: transparent;
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 6px 18px rgba(255, 92, 122, 0.3);
         }
 
         .settings-btn-action.danger {
@@ -1429,7 +1430,7 @@
             color: #fff;
             border-color: transparent;
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 8px 25px rgba(255, 92, 122, 0.35);
         }
 
         /* Guide Panel */
@@ -1622,7 +1623,7 @@
 
         .neko-theme-swatch.active {
             border-color: var(--accent-primary);
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+            box-shadow: 0 0 0 2px rgba(255, 92, 122, 0.25);
         }
 
         .neko-theme-swatch .swatch-circle {
@@ -1777,10 +1778,10 @@
         /* Light Mode */
         body.light-mode {
             --bg-primary: #ffffff;
-            --bg-secondary: #f5f5f7;
+            --bg-secondary: #f7ecf0;
             --bg-tertiary: #e8e8ed;
             --bg-card: #ffffff;
-            --bg-card-hover: #f5f5f7;
+            --bg-card-hover: #f7ecf0;
             --text-primary: #1d1d1f;
             --text-secondary: #6e6e73;
             --text-muted: #86868b;
@@ -2006,7 +2007,7 @@
             background: var(--accent-primary);
             color: #fff;
             border-color: transparent;
-            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 4px 14px rgba(255, 92, 122, 0.3);
         }
 
         .footer-nav a:active {
@@ -2030,7 +2031,7 @@
             background: var(--accent-primary);
             color: #fff;
             border-color: transparent;
-            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3);
+            box-shadow: 0 4px 14px rgba(255, 92, 122, 0.3);
         }
         .main-nav a:active {
             transform: scale(0.96);
@@ -2158,11 +2159,11 @@
         /* Button Hover Polish */
         .filter-btn:hover {
             transform: translateY(-1px);
-            box-shadow: 0 2px 10px rgba(59, 130, 246, 0.2);
+            box-shadow: 0 2px 10px rgba(255, 92, 122, 0.2);
         }
         .settings-btn-action:hover {
             transform: translateY(-1px);
-            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 4px 15px rgba(255, 92, 122, 0.35);
         }
         .share-btn:hover {
             transform: translateY(-1px);
@@ -2535,7 +2536,7 @@
             border-color: transparent;
             color: white;
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 6px 20px rgba(255, 92, 122, 0.35);
         }
 
         .app-modal-link.primary {
@@ -4163,7 +4164,7 @@
             <li><a href="https://tailscale.com" rel="noopener noreferrer" target="_blank">Tailscale</a><span class="tag">Mesh VPN</span></li>
             <li><a href="https://github.com/juanfont/headscale" rel="noopener noreferrer" target="_blank">Headscale</a><span class="tag">Self-hosted</span></li>
             <li><a href="https://dnscrypt.info" rel="noopener noreferrer" target="_blank">DNSCrypt</a><span class="tag">Encrypted</span></li>
-            <li><a href="https://0xerr0r.github.io/blocky" rel="noopener noreferrer" target="_blank">Blocky</a><span class="tag">DNS</span></li>
+            <li><a href="https://github.com/0xERR0R/blocky" rel="noopener noreferrer" target="_blank">Blocky</a><span class="tag">DNS</span></li>
             <li><a href="https://technitium.com/dns" rel="noopener noreferrer" target="_blank">Technitium DNS</a><span class="tag">DNS</span></li>
             <li><a href="https://www.nlnetlabs.nl/projects/unbound/about" rel="noopener noreferrer" target="_blank">Unbound</a><span class="tag">Resolver</span></li>
             <li><a href="https://www.knot-resolver.cz" rel="noopener noreferrer" target="_blank">Knot Resolver</a><span class="tag">Resolver</span></li>
@@ -4262,7 +4263,6 @@
             <li><a href="https://github.com/Nekomo-App/Nekozumi" rel="noopener noreferrer" target="_blank">Nekozumi</a><span class="tag">Manga</span></li>
             <li><a href="https://github.com/MarshMeadow/KamyTV" rel="noopener noreferrer" target="_blank">KamyTV</a><span class="tag">Anime</span></li>
             <li><a href="https://github.com/MarshMeadow/kamyroll-plusplus" rel="noopener noreferrer" target="_blank">Kamyroll++</a><span class="tag">Anime</span></li>
-            <li><a href="https://sozoapp.netlify.app" rel="noopener noreferrer" target="_blank">Sozo</a><span class="tag">Anime</span></li>
             <li><a href="https://github.com/MarshMeadow/Unofficial-Komori-Repo" rel="noopener noreferrer" target="_blank">Komori (unofficial archive)</a><span class="tag">Anime</span></li>
         </ul>
         </div>
@@ -4498,7 +4498,6 @@
             <li><a href="https://kaa.lt/" rel="noopener noreferrer" target="_blank">KickAssAnime</a><span class="tag">Popular</span></li>
             <li><a href="https://www.miruro.to/" rel="noopener noreferrer" target="_blank">Miruro</a><span class="tag">Modern</span></li>
             <li><a href="https://anime.uniquestream.net/" rel="noopener noreferrer" target="_blank">AnimeStream</a><span class="tag">Fast</span></li>
-            <li><a href="https://animeverse.to/" rel="noopener noreferrer" target="_blank">AnimeVerse</a><span class="tag">Multi</span></li>
             <li><a href="https://reanime.to/home" rel="noopener noreferrer" target="_blank">Re:ANIME</a><span class="tag">Quality</span></li>
             <li><a href="https://anizone.to/" rel="noopener noreferrer" target="_blank">AniZone</a><span class="tag">Dub</span></li>
             <li><a href="https://allmanga.to/anime?tr=sub&cty=ALL" rel="noopener noreferrer" target="_blank">All Manga (Anime)</a><span class="tag">Integrated</span></li>
@@ -5147,7 +5146,7 @@
             <li><a href="https://everythingmoe.com/s/pandabackup" rel="noopener noreferrer" target="_blank">Panda Backup</a><span class="tag">Archive</span></li>
             <li><a href="https://everythingmoe.com/s/karamoe" rel="noopener noreferrer" target="_blank">Karaoke Mugen</a><span class="tag">Karaoke</span></li>
             <li><a href="https://dantotsu-app-updater.vercel.app/" rel="noopener noreferrer" target="_blank">Dantotsu Updater</a><span class="tag">Updater</span></li>
-            <li><a href="https://github.com/MarshMeadow/dantotsu-updater-web" rel="noopener noreferrer" target="_blank">Dantotsu Updater (Source)</a><span class="tag">GitHub</span></li>
+            <li><a href="https://github.com/Nekomo-App/dantotsu-updater-web" rel="noopener noreferrer" target="_blank">Dantotsu Updater (Source)</a><span class="tag">GitHub</span></li>
         </ul>
         </div>
     </div>
@@ -5669,7 +5668,7 @@
             <li><a href="https://invidious.io" rel="noopener noreferrer" target="_blank">Invidious</a><span class="tag">Privacy</span></li>
             <li><a href="https://github.com/iv-org/invidious" rel="noopener noreferrer" target="_blank">Invidious (GitHub)</a><span class="tag">Source</span></li>
             <li><a href="https://github.com/yt-dlp/yt-dlp" rel="noopener noreferrer" target="_blank">yt-dlp</a><span class="tag">Downloader</span></li>
-            <li><a href="https://ytdl-org.github.io/youtube-dl/" rel="noopener noreferrer" target="_blank">youtube-dl</a><span class="tag">Downloader</span></li>
+            <li><a href="https://github.com/ytdl-org/youtube-dl" rel="noopener noreferrer" target="_blank">youtube-dl</a><span class="tag">Downloader</span></li>
         </ul>
         </div>
     </div>
@@ -5691,7 +5690,6 @@
             <li><a href="https://www.apkmirror.com" rel="noopener noreferrer" target="_blank">APKMirror</a><span class="tag">APK Source</span><span class="item-desc">A trusted source for clean, unmodified APKs — commonly used as the base for ReVanced/Morphe patching.</span></li>
             <li><a href="https://github.com/SpotX-Official/SpotX" rel="noopener noreferrer" target="_blank">SpotX</a><span class="tag">Spotify (Windows)</span><span class="item-desc">Patcher that removes ads and unlocks hidden features in the official Spotify desktop client.</span></li>
             <li><a href="https://github.com/SpotX-Official/SpotX-Bash" rel="noopener noreferrer" target="_blank">SpotX-Bash</a><span class="tag">Spotify (macOS/Linux)</span></li>
-                    <li><a href="https://xspottv.netlify.app" rel="noopener noreferrer" target="_blank">XSpotTV</a><span class="tag">Mod</span></li>
             <li><a href="https://github.com/MarshMeadow/RemoDB-mod" rel="noopener noreferrer" target="_blank">RemoDB Mod</a><span class="tag">Mod</span></li>
         </ul>
         </div>
@@ -5937,6 +5935,7 @@
             <li><a href="https://please.hackmii.com" rel="noopener noreferrer" target="_blank">LetterBomb</a><span class="tag">Wii Exploit</span></li>
             <li><a href="https://github.com/LumaTeam/Luma3DS" rel="noopener noreferrer" target="_blank">Luma3DS</a><span class="tag">3DS CFW</span></li>
             <li><a href="https://github.com/Atmosphere-NX/Atmosphere" rel="noopener noreferrer" target="_blank">Atmosphère</a><span class="tag">Switch CFW</span></li>
+            <li><a href="https://github.com/Pianist13r/console-gyro-bridge" rel="noopener noreferrer" target="_blank">Console Gyro Bridge</a><span class="tag">Switch Module</span><span class="item-desc">Atmosphère module that lets games use the console's gyro for motion aiming when controllers lack motion controls.</span></li>
             <li><a href="https://github.com/CTCaer/hekate" rel="noopener noreferrer" target="_blank">Hekate</a><span class="tag">Switch Bootloader</span></li>
             <li><a href="https://github.com/henkaku/henkaku" rel="noopener noreferrer" target="_blank">HENkaku</a><span class="tag">Vita Exploit</span></li>
             <li><a href="https://github.com/TheOfficialFloW/h-encore-2" rel="noopener noreferrer" target="_blank">h-encore²</a><span class="tag">Vita Exploit</span></li>
@@ -5959,10 +5958,10 @@
             <li><a href="https://github.com/wiidev/usbloadergx" rel="noopener noreferrer" target="_blank">USB Loader GX</a><span class="tag">Wii</span></li>
             <li><a href="https://github.com/Fledge68/WiiFlow_Lite" rel="noopener noreferrer" target="_blank">WiiFlow Lite</a><span class="tag">Wii</span></li>
             <li><a href="https://github.com/FIX94/Nintendont" rel="noopener noreferrer" target="_blank">Nintendont</a><span class="tag">Wii / GC</span></li>
-            <li><a href="https://bluebomb.glitch.me" rel="noopener noreferrer" target="_blank">BlueBomb</a><span class="tag">Wii Mini</span></li>
+            <li><a href="https://github.com/FullMetal5/bluebomb" rel="noopener noreferrer" target="_blank">BlueBomb</a><span class="tag">Wii Mini</span></li>
             <li><a href="https://github.com/emukidid/cleanrip" rel="noopener noreferrer" target="_blank">CleanRip</a><span class="tag">Wii / GC Dumper</span></li>
             <li><a href="https://github.com/Fail0verflow/hbc" rel="noopener noreferrer" target="_blank">The Homebrew Channel</a><span class="tag">Wii</span></li>
-            <li><a href="https://aroma-for-the-wii-u.github.io" rel="noopener noreferrer" target="_blank">Aroma</a><span class="tag">Wii U CFW</span></li>
+            <li><a href="https://aroma.foryour.cafe" rel="noopener noreferrer" target="_blank">Aroma</a><span class="tag">Wii U CFW</span></li>
             <li><a href="https://github.com/wiiu-env/Tiramisu" rel="noopener noreferrer" target="_blank">Tiramisu</a><span class="tag">Wii U CFW</span></li>
             <li><a href="https://github.com/GaryOderNichts/Bloopair" rel="noopener noreferrer" target="_blank">Bloopair</a><span class="tag">Wii U</span></li>
             <li><a href="https://pspunk.com" rel="noopener noreferrer" target="_blank">PSPunk Guide</a><span class="tag">PSP Guide</span></li>
@@ -5985,8 +5984,8 @@
             <li><a href="https://www.realmodscene.com" rel="noopener noreferrer" target="_blank">Aurora Dashboard</a><span class="tag">Xbox 360</span></li>
             <li><a href="https://consolemods.org/wiki/Xbox_360:DashLaunch" rel="noopener noreferrer" target="_blank">DashLaunch</a><span class="tag">Xbox 360</span></li>
             <li><a href="https://github.com/XboxDev/endgame-exploit" rel="noopener noreferrer" target="_blank">ENDGAME</a><span class="tag">OG Xbox</span></li>
-            <li><a href="https://github.com/Team-Resurgent/PrometheOS" rel="noopener noreferrer" target="_blank">PrometheOS</a><span class="tag">OG Xbox</span></li>
-            <li><a href="https://github.com/xbmc4xbox/xbmc4xbox" rel="noopener noreferrer" target="_blank">XBMC4Xbox</a><span class="tag">OG Xbox</span></li>
+            <li><a href="https://github.com/Team-Resurgent/PrometheOS-Firmware" rel="noopener noreferrer" target="_blank">PrometheOS</a><span class="tag">OG Xbox</span></li>
+            <li><a href="https://github.com/xbmc4xbox/kodi4xbox" rel="noopener noreferrer" target="_blank">XBMC4Xbox</a><span class="tag">OG Xbox</span></li>
             <li><a href="https://ppcenter.webou.net/pskai/" rel="noopener noreferrer" target="_blank">Pseudo Saturn Kai</a><span class="tag">Saturn</span></li>
             <li><a href="https://github.com/DC-SWAT/DreamShell" rel="noopener noreferrer" target="_blank">DreamShell</a><span class="tag">Dreamcast</span></li>
             <li><a href="https://gc-forever.com/wiki/index.php?title=Game_Boy_Interface" rel="noopener noreferrer" target="_blank">Game Boy Interface</a><span class="tag">GameCube</span></li>
@@ -6468,11 +6467,11 @@
         <div class="theme-custom-row">
             <label class="theme-custom-label" for="themeCustomPrimary">
                 Primary
-                <input type="color" id="themeCustomPrimary" value="#3b82f6">
+                <input type="color" id="themeCustomPrimary" value="#ff5c7a">
             </label>
             <label class="theme-custom-label" for="themeCustomSecondary">
                 Secondary
-                <input type="color" id="themeCustomSecondary" value="#f472b6">
+                <input type="color" id="themeCustomSecondary" value="#e5395f">
             </label>
         </div>
         <div class="setting-row">

@@ -9,7 +9,8 @@
     const CUSTOM_KEY = 'nekos_accent_custom';
 
     const PRESETS = {
-        'blue-pink':    { name: 'Blue & Pink (Default)', primary: '#3b82f6', secondary: '#f472b6', angle: 115 },
+        'nekomo-rose':  { name: 'Nekomo Rose (Default)', primary: '#ff5c7a', secondary: '#e5395f', angle: 120 },
+        'blue-pink':    { name: 'Classic Blue & Pink',   primary: '#3b82f6', secondary: '#f472b6', angle: 115 },
         'blue-purple':  { name: 'Blue & Purple',          primary: '#3b82f6', secondary: '#8b5cf6', angle: 135 },
         'teal-green':   { name: 'Teal & Green',           primary: '#14b8a6', secondary: '#22c55e', angle: 120 },
         'amber-orange': { name: 'Amber & Orange',         primary: '#f59e0b', secondary: '#fb923c', angle: 110 },
@@ -27,15 +28,15 @@
     }
 
     function getPresetName() {
-        return localStorage.getItem(PRESET_KEY) || 'blue-pink';
+        return localStorage.getItem(PRESET_KEY) || 'nekomo-rose';
     }
 
     function getActiveColors() {
         const name = getPresetName();
         if (name === 'custom') {
-            return getCustom() || PRESETS['blue-pink'];
+            return getCustom() || PRESETS['nekomo-rose'];
         }
-        return PRESETS[name] || PRESETS['blue-pink'];
+        return PRESETS[name] || PRESETS['nekomo-rose'];
     }
 
     function apply(colors) {
