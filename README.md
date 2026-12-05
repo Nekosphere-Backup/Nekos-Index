@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Nekos-Index](https://github.com/Nekomo-App/Nekos-Index)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Neko's Index
 
 > Open-source apps and privacy tools, hand-picked and organized so you can actually find what you need.
